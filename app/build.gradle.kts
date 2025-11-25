@@ -46,16 +46,19 @@ dependencies {
     androidTestImplementation(libs.ext.junit)
     androidTestImplementation(libs.espresso.core)
     implementation("com.google.android.gms:play-services-maps:19.2.0")
-    implementation("com.google.android.gms:play-services-location:21.0.1")
     implementation(libs.firebase.bom)
     implementation(libs.firebase.analytics)
     implementation("com.google.firebase:firebase-database:20.2.2")
     implementation(platform("com.google.firebase:firebase-bom:32.1.1"))
     implementation("com.google.firebase:firebase-analytics")
-
-
-
-
-
-
+    implementation("com.google.android.material:material:1.12.0")
+    implementation("androidx.core:core-ktx:1.1.0")
+    implementation("androidx.appcompat:appcompat:1.6.1")
+    implementation("androidx.constraintlayout:constraintlayout:2.1.4")
+    implementation("com.google.android.gms:play-services-location:21.0.1")
+    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.6.4")
+    implementation("com.google.android.material:material:1.9.0")
+    implementation("com.google.android.libraries.places:places:3.3.0")
 }
+
+
